@@ -1,0 +1,20 @@
+{
+  "strategy": "V5.16 Mom126Skip21",
+  "purpose": "Official monthly live target; immutable during the month",
+  "official_month": "2026-12",
+  "source_signal_date": "2026-12-01",
+  "rebalance_date": "2026-12-01",
+  "allocation_submitted_date": null,
+  "live_effective_date": "2026-12-01",
+  "next_scheduled_rebalance_month": "2027-01",
+  "next_scheduled_rebalance_date": "2027-01-01",
+  "locked_at_utc": "2026-12-02T16:24:05.444197+00:00",
+  "holdings": 13,
+  "weight_sum": 0.9999999999999999,
+  "source_target_csv": "outputs_option2_v5_16_score_tilted_cvar/walk_forward_windows/2023/final_target_weights_tradeable.csv",
+  "source_attribution_csv": "outputs_option2_v5_16_score_tilted_cvar/walk_forward_windows/2023/allocation_attribution_by_rebalance.csv",
+  "source_commit": "7c50d64900d37349b59e4d4ebd152aeb63dd105c",
+  "source_run_url": "https://github.com/rohanptl/Gemini-riskfolio-lib/actions/runs/46924826494",
+  "source_artifact": "v516-rolling-asof-2026-12-01-24",
+  "monitor_policy": "NO_TRADE_MONITOR_ONLY until next scheduled rebalance"
+}
