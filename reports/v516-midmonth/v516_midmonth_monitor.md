@@ -8,27 +8,27 @@
 - Source market-close signal date: 2026-12-01
 - Allocation submitted date: not recorded
 - Live effective date: 2026-12-01
-- Latest common price date: 2026-12-04
+- Latest common price date: 2026-12-11
 - Next scheduled rebalance: 2027-01-01
-- Estimated return since lock: 0.95%
-- Current drawdown since lock: 0.00%
-- Maximum drawdown since lock: 0.00%
-- Maximum estimated weight drift: 0.46 percentage points
+- Estimated return since lock: -0.51%
+- Current drawdown since lock: -1.45%
+- Maximum drawdown since lock: -1.45%
+- Maximum estimated weight drift: 0.38 percentage points
 
 ## Largest estimated drifts
 
 | Ticker | Locked target | Estimated weight | Drift (percentage points) |
 |---|---:|---:|---:|
-| SGOV | 53.00% | 52.54% | -0.46 |
-| CIBR | 5.00% | 5.45% | +0.45 |
-| IBB | 5.00% | 5.15% | +0.15 |
-| XBI | 5.00% | 5.08% | +0.08 |
-| XLE | 6.00% | 5.93% | -0.07 |
-| XLV | 4.00% | 4.06% | +0.06 |
-| BKLN | 5.00% | 4.96% | -0.04 |
-| JAAA | 5.00% | 4.96% | -0.04 |
-| DBMF | 2.00% | 1.96% | -0.04 |
-| KIE | 3.00% | 2.96% | -0.04 |
+| XLE | 6.00% | 5.62% | -0.38 |
+| SGOV | 53.00% | 53.35% | +0.35 |
+| CIBR | 5.00% | 5.27% | +0.27 |
+| KIE | 3.00% | 2.82% | -0.18 |
+| XBI | 5.00% | 4.90% | -0.10 |
+| VTV | 2.00% | 1.95% | -0.05 |
+| UAE | 2.00% | 2.04% | +0.04 |
+| JAAA | 5.00% | 5.04% | +0.04 |
+| BKLN | 5.00% | 5.03% | +0.03 |
+| DBMF | 2.00% | 1.97% | -0.03 |
 
 ## How to use this report
 
