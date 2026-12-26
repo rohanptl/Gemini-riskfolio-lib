@@ -8,27 +8,27 @@
 - Source market-close signal date: 2026-12-01
 - Allocation submitted date: not recorded
 - Live effective date: 2026-12-01
-- Latest common price date: 2026-12-17
+- Latest common price date: 2026-12-24
 - Next scheduled rebalance: 2027-01-01
-- Estimated return since lock: -0.00%
-- Current drawdown since lock: -0.95%
+- Estimated return since lock: 0.97%
+- Current drawdown since lock: 0.00%
 - Maximum drawdown since lock: -1.86%
-- Maximum estimated weight drift: 0.51 percentage points
+- Maximum estimated weight drift: 0.83 percentage points
 
 ## Largest estimated drifts
 
 | Ticker | Locked target | Estimated weight | Drift (percentage points) |
 |---|---:|---:|---:|
-| CIBR | 5.00% | 5.51% | +0.51 |
-| XLE | 6.00% | 5.58% | -0.42 |
-| KIE | 3.00% | 2.79% | -0.21 |
-| SGOV | 53.00% | 53.10% | +0.10 |
-| XLV | 4.00% | 3.93% | -0.07 |
-| UAE | 2.00% | 2.06% | +0.06 |
-| IBB | 5.00% | 5.06% | +0.06 |
-| VTV | 2.00% | 1.95% | -0.05 |
-| BKLN | 5.00% | 5.02% | +0.02 |
-| DBMF | 2.00% | 1.98% | -0.02 |
+| CIBR | 5.00% | 5.83% | +0.83 |
+| SGOV | 53.00% | 52.65% | -0.35 |
+| XBI | 5.00% | 4.85% | -0.15 |
+| KIE | 3.00% | 2.86% | -0.14 |
+| XLE | 6.00% | 5.89% | -0.11 |
+| DBMF | 2.00% | 1.96% | -0.04 |
+| UAE | 2.00% | 2.03% | +0.03 |
+| JAAA | 5.00% | 4.97% | -0.03 |
+| BOXX | 3.00% | 2.98% | -0.02 |
+| BKLN | 5.00% | 4.98% | -0.02 |
 
 ## How to use this report
 
