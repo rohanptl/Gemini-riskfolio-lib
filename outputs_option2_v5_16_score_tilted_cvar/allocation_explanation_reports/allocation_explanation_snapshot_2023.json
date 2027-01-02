@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-02T16:24:04",
+  "created_at": "2027-01-02T01:33:16",
   "output_dir": "outputs_option2_v5_16_score_tilted_cvar",
   "window_name": "2023",
   "window_dir": "outputs_option2_v5_16_score_tilted_cvar/walk_forward_windows/2023",
@@ -22,94 +22,59 @@
   "final_holdings": [
     {
       "Ticker": "SGOV",
-      "FinalWeight": 0.53,
-      "FinalWeightPct": "53.00%",
+      "FinalWeight": 0.56,
+      "FinalWeightPct": "56.00%",
       "SelectionBucket": "Cash / risk-control sleeve",
       "PlainEnglishExplanation": "SGOV is the cash/T-bill sleeve. The model uses it when it does not want the full portfolio in risk ETFs, usually because market breadth is weaker or the selected ETF basket is too volatile."
     },
     {
-      "Ticker": "XLE",
-      "FinalWeight": 0.06,
-      "FinalWeightPct": "6.00%",
-      "SelectionBucket": "Carryover / turnover-constrained holding",
-      "PlainEnglishExplanation": "XLE is likely a carryover holding. It may remain because V5.16 limits monthly turnover, so the portfolio does not fully replace old positions in one rebalance. Main positives: above longer-term trend, positive 6-month momentum. Saved model note: Carryover/kept holding from prior rebalance; still above pruning threshold."
-    },
-    {
-      "Ticker": "CIBR",
-      "FinalWeight": 0.05,
-      "FinalWeightPct": "5.00%",
-      "SelectionBucket": "Carryover / turnover-constrained holding",
-      "PlainEnglishExplanation": "CIBR is likely a carryover holding. It may remain because V5.16 limits monthly turnover, so the portfolio does not fully replace old positions in one rebalance. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Carryover/kept holding from prior rebalance; still above pruning threshold."
-    },
-    {
       "Ticker": "BKLN",
-      "FinalWeight": 0.05,
-      "FinalWeightPct": "5.00%",
+      "FinalWeight": 0.08,
+      "FinalWeightPct": "8.00%",
       "SelectionBucket": "Selected by latest signal basket",
       "PlainEnglishExplanation": "BKLN received an allocation because it passed the latest ETF selection process, survived the diversification/correlation filter, and then received a weight from CVaR risk sizing plus the score tilt. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Current eligible ETF selected by the V5.7/V5.9b signal layer."
     },
     {
       "Ticker": "JAAA",
-      "FinalWeight": 0.05,
-      "FinalWeightPct": "5.00%",
+      "FinalWeight": 0.08,
+      "FinalWeightPct": "8.00%",
       "SelectionBucket": "Selected by latest signal basket",
       "PlainEnglishExplanation": "JAAA received an allocation because it passed the latest ETF selection process, survived the diversification/correlation filter, and then received a weight from CVaR risk sizing plus the score tilt. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Current eligible ETF selected by the V5.7/V5.9b signal layer."
     },
     {
-      "Ticker": "IBB",
-      "FinalWeight": 0.05,
-      "FinalWeightPct": "5.00%",
+      "Ticker": "CIBR",
+      "FinalWeight": 0.07,
+      "FinalWeightPct": "7.00%",
       "SelectionBucket": "Selected by latest signal basket",
-      "PlainEnglishExplanation": "IBB received an allocation because it passed the latest ETF selection process, survived the diversification/correlation filter, and then received a weight from CVaR risk sizing plus the score tilt. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Current eligible ETF selected by the V5.7/V5.9b signal layer."
-    },
-    {
-      "Ticker": "XBI",
-      "FinalWeight": 0.05,
-      "FinalWeightPct": "5.00%",
-      "SelectionBucket": "Carryover / turnover-constrained holding",
-      "PlainEnglishExplanation": "XBI is likely a carryover holding. It may remain because V5.16 limits monthly turnover, so the portfolio does not fully replace old positions in one rebalance. Main positives: above medium-term trend, above longer-term trend, positive 6-month momentum. Saved model note: Carryover/kept holding from prior rebalance; still above pruning threshold."
-    },
-    {
-      "Ticker": "XLV",
-      "FinalWeight": 0.04,
-      "FinalWeightPct": "4.00%",
-      "SelectionBucket": "Selected by latest signal basket",
-      "PlainEnglishExplanation": "XLV received an allocation because it passed the latest ETF selection process, survived the diversification/correlation filter, and then received a weight from CVaR risk sizing plus the score tilt. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Current eligible ETF selected by the V5.7/V5.9b signal layer."
+      "PlainEnglishExplanation": "CIBR received an allocation because it passed the latest ETF selection process, survived the diversification/correlation filter, and then received a weight from CVaR risk sizing plus the score tilt. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Current eligible ETF selected by the V5.7/V5.9b signal layer."
     },
     {
       "Ticker": "BOXX",
-      "FinalWeight": 0.03,
-      "FinalWeightPct": "3.00%",
+      "FinalWeight": 0.07,
+      "FinalWeightPct": "7.00%",
       "SelectionBucket": "Selected by latest signal basket",
       "PlainEnglishExplanation": "BOXX received an allocation because it passed the latest ETF selection process, survived the diversification/correlation filter, and then received a weight from CVaR risk sizing plus the score tilt. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Current eligible ETF selected by the V5.7/V5.9b signal layer."
     },
     {
-      "Ticker": "KIE",
-      "FinalWeight": 0.03,
-      "FinalWeightPct": "3.00%",
-      "SelectionBucket": "Selected by latest signal basket",
-      "PlainEnglishExplanation": "KIE received an allocation because it passed the latest ETF selection process, survived the diversification/correlation filter, and then received a weight from CVaR risk sizing plus the score tilt. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Current eligible ETF selected by the V5.7/V5.9b signal layer."
-    },
-    {
       "Ticker": "UAE",
-      "FinalWeight": 0.02,
-      "FinalWeightPct": "2.00%",
+      "FinalWeight": 0.07,
+      "FinalWeightPct": "7.00%",
       "SelectionBucket": "Selected by latest signal basket",
       "PlainEnglishExplanation": "UAE received an allocation because it passed the latest ETF selection process, survived the diversification/correlation filter, and then received a weight from CVaR risk sizing plus the score tilt. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Current eligible ETF selected by the V5.7/V5.9b signal layer."
     },
     {
-      "Ticker": "VTV",
-      "FinalWeight": 0.02,
-      "FinalWeightPct": "2.00%",
-      "SelectionBucket": "Carryover / turnover-constrained holding",
-      "PlainEnglishExplanation": "VTV is likely a carryover holding. It may remain because V5.16 limits monthly turnover, so the portfolio does not fully replace old positions in one rebalance. Main positives: above medium-term trend, above longer-term trend, positive 6-month momentum. Saved model note: Carryover/kept holding from prior rebalance; still above pruning threshold."
+      "Ticker": "XLE",
+      "FinalWeight": 0.04,
+      "FinalWeightPct": "4.00%",
+      "SelectionBucket": "Selected by latest signal basket",
+      "PlainEnglishExplanation": "XLE received an allocation because it passed the latest ETF selection process, survived the diversification/correlation filter, and then received a weight from CVaR risk sizing plus the score tilt. Main positives: above medium-term trend, above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Current eligible ETF selected by the V5.7/V5.9b signal layer."
     },
     {
-      "Ticker": "DBMF",
-      "FinalWeight": 0.02,
-      "FinalWeightPct": "2.00%",
+      "Ticker": "XLV",
+      "FinalWeight": 0.03,
+      "FinalWeightPct": "3.00%",
       "SelectionBucket": "Carryover / turnover-constrained holding",
-      "PlainEnglishExplanation": "DBMF is likely a carryover holding. It may remain because V5.16 limits monthly turnover, so the portfolio does not fully replace old positions in one rebalance. Main positives: above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Carryover/kept holding from prior rebalance; still above pruning threshold."
+      "PlainEnglishExplanation": "XLV is likely a carryover holding. It may remain because V5.16 limits monthly turnover, so the portfolio does not fully replace old positions in one rebalance. Main positives: above longer-term trend, positive 3-month momentum, positive 6-month momentum. Saved model note: Carryover/kept holding from prior rebalance; still above pruning threshold."
     }
   ]
 }
