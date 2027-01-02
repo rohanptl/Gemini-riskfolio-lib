@@ -4,31 +4,29 @@
 
 **Instruction: NO TRADE. Keep the locked monthly Wealthfront targets.**
 
-- Official month: 2026-12
-- Source market-close signal date: 2026-12-01
+- Official month: 2027-01
+- Source market-close signal date: 2026-12-31
 - Allocation submitted date: not recorded
-- Live effective date: 2026-12-01
-- Latest common price date: 2026-12-24
-- Next scheduled rebalance: 2027-01-01
-- Estimated return since lock: 0.97%
-- Current drawdown since lock: 0.00%
-- Maximum drawdown since lock: -1.86%
-- Maximum estimated weight drift: 0.83 percentage points
+- Live effective date: 2027-01-01
+- Latest common price date: 2026-12-31
+- Next scheduled rebalance: 2027-02-01
+- Estimated return since lock: N/A
+- Current drawdown since lock: N/A
+- Maximum drawdown since lock: N/A
+- Maximum estimated weight drift: 0.00 percentage points
 
 ## Largest estimated drifts
 
 | Ticker | Locked target | Estimated weight | Drift (percentage points) |
 |---|---:|---:|---:|
-| CIBR | 5.00% | 5.83% | +0.83 |
-| SGOV | 53.00% | 52.65% | -0.35 |
-| XBI | 5.00% | 4.85% | -0.15 |
-| KIE | 3.00% | 2.86% | -0.14 |
-| XLE | 6.00% | 5.89% | -0.11 |
-| DBMF | 2.00% | 1.96% | -0.04 |
-| UAE | 2.00% | 2.03% | +0.03 |
-| JAAA | 5.00% | 4.97% | -0.03 |
-| BOXX | 3.00% | 2.98% | -0.02 |
-| BKLN | 5.00% | 4.98% | -0.02 |
+| SGOV | 56.00% | 56.00% | +0.00 |
+| BKLN | 8.00% | 8.00% | +0.00 |
+| JAAA | 8.00% | 8.00% | +0.00 |
+| CIBR | 7.00% | 7.00% | +0.00 |
+| BOXX | 7.00% | 7.00% | +0.00 |
+| UAE | 7.00% | 7.00% | +0.00 |
+| XLE | 4.00% | 4.00% | +0.00 |
+| XLV | 3.00% | 3.00% | +0.00 |
 
 ## How to use this report
 
